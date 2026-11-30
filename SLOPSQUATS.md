@@ -1,6 +1,6 @@
 # Live slopsquats
 
-_Generated 2026-11-23 by [`scripts/hunt.mjs`](scripts/hunt.mjs). Regenerated weekly._
+_Generated 2026-11-30 by [`scripts/hunt.mjs`](scripts/hunt.mjs). Regenerated weekly._
 
 Garbling rules: scope dropped, dot↔hyphen, hyphen dropped, plugin prefix dropped, `js`
 appended (npm); `python-`/`py` prefix added or dropped, digit suffix confusion,
@@ -15,8 +15,8 @@ small or new is not evidence of anything.
 
 Start from 240 well-known packages, produce the names a model plausibly emits
 instead of each one, and run every candidate through pkgtruth. **773 candidates
-checked; 263 exist on npm; 116 came back DANGER;** 49 meet the
-bar for this page and 67 are withheld.
+checked; 263 exist on npm; 113 came back DANGER;** 49 meet the
+bar for this page and 64 are withheld.
 
 ### A. npm security placeholders — 36
 
@@ -25,42 +25,42 @@ placeholder. Anything still installing them is installing the name an attacker c
 
 | name | installs / week | garbled from | signals |
 |---|---|---|---|
-| `crossenv` | 2,460 | `cross-env` | npm security placeholder, impersonates popular package |
-| `eslint-js` | 2,207 | `@eslint/js` | npm security placeholder |
-| `node.js` | 1,266 | `node` | npm security placeholder |
-| `supabase-js` | 576 | `@supabase/supabase-js` | npm security placeholder |
-| `unused-imports` | 244 | `eslint-plugin-unused-imports` | npm security placeholder, impersonates popular package |
-| `mysqljs` | 240 | `mysql` | npm security placeholder, impersonates popular package |
-| `plugin-react` | 204 | `@vitejs/plugin-react` | npm security placeholder, impersonates popular package |
-| `nodemailer-js` | 195 | `nodemailer` | npm security placeholder |
-| `azure-identity` | 99 | `@azure/identity` | npm security placeholder |
-| `icons-material` | 70 | `@mui/icons-material` | npm security placeholder, impersonates popular package |
-| `sveltejs` | 31 | `svelte` | npm security placeholder, almost no adoption |
-| `client-s3` | 28 | `@aws-sdk/client-s3` | npm security placeholder, almost no adoption, impersonates popular package |
-| `jestjs` | 27 | `jest` | npm security placeholder, almost no adoption |
-| `types-node` | 19 | `@types/node` | npm security placeholder, almost no adoption |
-| `hookform-resolvers` | 15 | `@hookform/resolvers` | npm security placeholder, almost no adoption |
+| `crossenv` | 2,412 | `cross-env` | npm security placeholder, impersonates popular package |
+| `supabase-js` | 1,162 | `@supabase/supabase-js` | npm security placeholder |
+| `node.js` | 977 | `node` | npm security placeholder |
+| `eslint-js` | 923 | `@eslint/js` | npm security placeholder |
+| `icons-material` | 301 | `@mui/icons-material` | npm security placeholder |
+| `mysqljs` | 270 | `mysql` | npm security placeholder |
+| `nodemailer-js` | 189 | `nodemailer` | npm security placeholder, impersonates popular package |
+| `unused-imports` | 186 | `eslint-plugin-unused-imports` | npm security placeholder, impersonates popular package |
+| `plugin-react` | 178 | `@vitejs/plugin-react` | npm security placeholder, impersonates popular package |
+| `azure-identity` | 78 | `@azure/identity` | npm security placeholder |
+| `hookform-resolvers` | 29 | `@hookform/resolvers` | npm security placeholder, almost no adoption |
+| `sveltejs` | 25 | `svelte` | npm security placeholder, almost no adoption |
+| `types-node` | 16 | `@types/node` | npm security placeholder, almost no adoption |
 | `commander-js` | 15 | `commander` | npm security placeholder, almost no adoption, impersonates popular package |
-| `node-pino` | 12 | `pino` | npm security placeholder, almost no adoption |
-| `typescriptjs` | 6 | `typescript` | npm security placeholder, almost no adoption |
-| `prettierjs` | 6 | `prettier` | npm security placeholder, almost no adoption |
-| `luxon-js` | 6 | `luxon` | npm security placeholder, almost no adoption |
-| `mocha-js` | 5 | `mocha` | npm security placeholder, almost no adoption |
-| `vitestjs` | 5 | `vitest` | npm security placeholder, almost no adoption |
+| `client-s3` | 12 | `@aws-sdk/client-s3` | npm security placeholder, almost no adoption, impersonates popular package |
+| `jestjs` | 12 | `jest` | npm security placeholder, almost no adoption |
+| `node-pino` | 11 | `pino` | npm security placeholder, almost no adoption |
+| `node-prettier` | 5 | `prettier` | npm security placeholder, almost no adoption |
 | `cypressjs` | 5 | `cypress` | npm security placeholder, almost no adoption |
-| `jsdom-js` | 5 | `jsdom` | npm security placeholder, almost no adoption, impersonates popular package |
-| `winston-js` | 5 | `winston` | npm security placeholder, almost no adoption, impersonates popular package |
-| `immer-js` | 5 | `immer` | npm security placeholder, almost no adoption, impersonates popular package |
-| `nodemonjs` | 5 | `nodemon` | npm security placeholder, almost no adoption |
-| `node-prettier` | 4 | `prettier` | npm security placeholder, almost no adoption |
-| `nanoid-js` | 4 | `nanoid` | npm security placeholder, almost no adoption, impersonates popular package |
+| `mocha-js` | 4 | `mocha` | npm security placeholder, almost no adoption, impersonates popular package |
+| `jsdom-js` | 4 | `jsdom` | npm security placeholder, almost no adoption |
 | `inquirer-js` | 4 | `inquirer` | npm security placeholder, almost no adoption |
+| `winston-js` | 4 | `winston` | npm security placeholder, almost no adoption, impersonates popular package |
 | `node-winston` | 4 | `winston` | npm security placeholder, almost no adoption |
+| `nodemonjs` | 4 | `nodemon` | npm security placeholder, almost no adoption |
+| `typescriptjs` | 3 | `typescript` | npm security placeholder, almost no adoption |
+| `prettierjs` | 3 | `prettier` | npm security placeholder, almost no adoption |
+| `nanoid-js` | 3 | `nanoid` | npm security placeholder, almost no adoption, impersonates popular package |
+| `luxon-js` | 3 | `luxon` | npm security placeholder, almost no adoption, impersonates popular package |
 | `zod-js` | 3 | `zod` | npm security placeholder, almost no adoption, impersonates popular package |
 | `yupjs` | 3 | `yup` | npm security placeholder, almost no adoption |
-| `yargs-js` | 3 | `yargs` | npm security placeholder, almost no adoption, impersonates popular package |
+| `yargs-js` | 3 | `yargs` | npm security placeholder, almost no adoption |
+| `immer-js` | 3 | `immer` | npm security placeholder, almost no adoption |
 | `rxjs-js` | 3 | `rxjs` | npm security placeholder, almost no adoption, impersonates popular package |
-| `jsonwebtoken-js` | 0 | `jsonwebtoken` | npm security placeholder, almost no adoption, impersonates popular package |
+| `vitestjs` | 2 | `vitest` | npm security placeholder, almost no adoption |
+| `jsonwebtoken-js` | 0 | `jsonwebtoken` | npm security placeholder, almost no adoption |
 
 ### B. Deprecated names whose own notice points elsewhere — 13
 
@@ -70,26 +70,26 @@ they belong somewhere else.
 
 | name | installs / week | points to | signals |
 |---|---|---|---|
-| `rollup-plugin-node-resolve` | 895,446 | `@rollup/plugin-node-resolve` | deprecated, impersonates popular package |
-| `node-sass` | 788,528 | `sass` | deprecated, impersonates popular package |
-| `babel-macros` | 218,660 | `babel-plugin-macros` | deprecated, impersonates popular package |
-| `jest-dom` | 155,421 | `@testing-library/jest-dom` | deprecated, impersonates popular package |
-| `typescript-eslint-parser` | 137,350 | `@typescript-eslint/parser` | deprecated, impersonates popular package |
-| `react-testing-library` | 47,728 | `@testing-library/react` | deprecated, impersonates popular package |
-| `turf` | 21,429 | `@turf/turf` | deprecated, impersonates popular package |
-| `socket-io` | 2,829 | `socket.io` | deprecated, impersonates popular package |
-| `expressjs` | 1,026 | `express` | deprecated |
-| `auth0-react` | 557 | `@auth0/auth0-react` | deprecated, impersonates popular package |
-| `node-tar` | 383 | `tar` | deprecated, impersonates popular package |
-| `node-semver` | 109 | `semver` | deprecated |
-| `clerk-nextjs` | 22 | `@clerk/nextjs` | deprecated, almost no adoption |
+| `node-sass` | 851,575 | `sass` | deprecated, impersonates popular package |
+| `rollup-plugin-node-resolve` | 850,824 | `@rollup/plugin-node-resolve` | deprecated, impersonates popular package |
+| `jest-dom` | 135,835 | `@testing-library/jest-dom` | deprecated, impersonates popular package |
+| `typescript-eslint-parser` | 114,898 | `@typescript-eslint/parser` | deprecated, impersonates popular package |
+| `react-testing-library` | 55,403 | `@testing-library/react` | deprecated, impersonates popular package |
+| `turf` | 21,613 | `@turf/turf` | deprecated, impersonates popular package |
+| `babel-macros` | 21,201 | `babel-plugin-macros` | deprecated, impersonates popular package |
+| `socket-io` | 10,700 | `socket.io` | deprecated, impersonates popular package |
+| `expressjs` | 727 | `express` | deprecated |
+| `node-tar` | 510 | `tar` | deprecated, impersonates popular package |
+| `auth0-react` | 138 | `@auth0/auth0-react` | deprecated |
+| `node-semver` | 122 | `semver` | deprecated |
+| `clerk-nextjs` | 44 | `@clerk/nextjs` | deprecated, almost no adoption |
 
 ## PyPI
 
 Start from 124 well-known packages, produce the names a model plausibly emits
 instead of each one, and run every candidate through pkgtruth. **1109 candidates
-checked; 118 exist on PyPI; 87 came back DANGER;** 2 meet the
-bar for this page and 85 are withheld.
+checked; 118 exist on PyPI; 88 came back DANGER;** 2 meet the
+bar for this page and 86 are withheld.
 
 PyPI deletes malicious projects outright rather than leaving a placeholder, so a purged
 name simply no longer exists and is not listed here. What remains are names that exist,
@@ -103,8 +103,8 @@ they belong somewhere else.
 
 | name | installs / week | points to | signals |
 |---|---|---|---|
-| `sklearn` | 353,396 | `scikit-learn` | deprecated, impersonates popular package |
-| `pytorch` | 40,411 | `torch` | deprecated, impersonates popular package |
+| `sklearn` | 349,104 | `scikit-learn` | deprecated, impersonates popular package |
+| `pytorch` | 40,212 | `torch` | deprecated, impersonates popular package |
 
 ## Reproduce
 
